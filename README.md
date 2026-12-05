@@ -4,12 +4,13 @@ A plugin made for videos. It gives you better control over your server: block ch
 
 ## Commands
 
-| Command | Description |
-|---|---|
+| Command | Description                                                                               |
+|---|-------------------------------------------------------------------------------------------|
 | `/plotarmor <player>` | Makes the player immortal by leaving them at half a heart whenever they are about to die. |
-| `/hardcore` | Toggles fake hardcore with no texture pack needed (requires PacketEvents). |
-| `/chat` | Toggles chat for non-ops. |
-| `/eventshelper` | Opens a GUI with other options. |
+| `/hardcore` | Toggles fake hardcore with no texture pack needed (requires PacketEvents).                |
+| `/chat` | Toggles chat for non-ops.                                                                 |
+| `/eventshelper` | Opens a GUI with other options.                                                           |
+| `/restart <timer>` | Restarts the server with the inputted time, example: 10s, 10m, 1h.                        |
 
 ## Requirements
 
