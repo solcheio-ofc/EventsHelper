@@ -30,12 +30,12 @@ public class HardcoreCommand implements CommandExecutor, TabCompleter {
                 MessageTemplates.sendError(player, "You do not have permission to use this command.");
                 return true;
             }
-            plugin.getConfig().set("hardcore", !plugin.getConfig().getBoolean("hardcore"));
-            plugin.saveConfig();
-            Bukkit.getOnlinePlayers().forEach(on -> on.kick(
-                    Component.text("Hardcore is now "+(plugin.getConfig().getBoolean("hardcore")?"enabled":"disabled")+"(rejoin)", NamedTextColor.YELLOW)
-            ));
         }
+        plugin.getConfig().set("hardcore", !plugin.getConfig().getBoolean("hardcore"));
+        plugin.saveConfig();
+        Bukkit.getOnlinePlayers().forEach(on -> on.kick(
+                Component.text("Hardcore is now "+(plugin.getConfig().getBoolean("hardcore")?"enabled":"disabled")+" (rejoin)", NamedTextColor.YELLOW)
+        ));
         return true;
     }
 

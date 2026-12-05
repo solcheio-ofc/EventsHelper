@@ -14,3 +14,9 @@ commands:
   hardcore:
     aliases: [hc, hardcore]
     description: Toggles hardcore mode (fake hardcore)
+  plotarmor:
+    aliases: [pa, plotarmor]
+    description: Adds plot armor to someone
+  lock:
+    aliases: [lock]
+    description: Locks/Unlocks the server joinability for non-ops.
