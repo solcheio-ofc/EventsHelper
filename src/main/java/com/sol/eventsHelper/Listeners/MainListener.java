@@ -29,7 +29,7 @@ public class MainListener implements Listener {
     public void onPreJoin(AsyncPlayerPreLoginEvent event) {
         boolean isOp = false;
         for (OfflinePlayer operator : Bukkit.getOperators()) {
-            if (event.getUniqueId() == operator.getUniqueId()) isOp = true;
+            if (event.getUniqueId().equals(operator.getUniqueId())) isOp = true;
         }
         if (!isOp && plugin.getConfig().getBoolean("locked")) event.disallow(AsyncPlayerPreLoginEvent.Result.KICK_OTHER, Component.text("Server is closed.", NamedTextColor.YELLOW));
     }
@@ -47,7 +47,10 @@ public class MainListener implements Listener {
     public void onDeath(PlayerDeathEvent event) {
         Player player = event.getPlayer();
         UUID uuid = player.getUniqueId();
-        if (plugin.getConfig().contains("plotarmors."+uuid.toString())) event.setCancelled(true);
+        if (plugin.getConfig().contains("plotarmors."+uuid.toString())) {
+            event.setCancelled(true);
+            player.setHealth(0.1);
+        };
     }
 
     @EventHandler
