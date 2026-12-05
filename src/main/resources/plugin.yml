@@ -1,0 +1,6 @@
+name: EventsHelper
+version: '${version}'
+
+main: com.sol.eventsHelper.EventsHelper
+api-version: '26.2'
+load: POSTWORLD
