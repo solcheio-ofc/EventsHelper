@@ -7,3 +7,10 @@ website: https://github.com/solcheio-ofc/EventsHelper
 main: com.sol.eventsHelper.EventsHelper
 api-version: '26.2'
 load: POSTWORLD
+
+depend: [packetevents]
+
+commands:
+  hardcore:
+    aliases: [hc, hardcore]
+    description: Toggles hardcore mode (fake hardcore)
