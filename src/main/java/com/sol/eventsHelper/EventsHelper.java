@@ -5,6 +5,7 @@ import com.github.retrooper.packetevents.event.PacketListenerPriority;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.sol.eventsHelper.Listeners.CustomPacketsListener;
+import com.sol.eventsHelper.Listeners.MainListener;
 import com.sol.eventsHelper.Managers.CommandsManager;
 import com.sol.eventsHelper.Managers.PluginManager;
 import com.sol.eventsHelper.Utils.ConfigFormatter;
@@ -44,13 +45,15 @@ public final class EventsHelper extends JavaPlugin {
         getConfig().options().copyDefaults(true);
         saveDefaultConfig();
 
+        Bukkit.getPluginManager().registerEvents(new MainListener(this), this);
+
         PacketEvents.getAPI().init();
 
         this.installScheduledRestart();
 
         ConfigFormatter.format(this);
-        CommandsManager.init(this);
         PluginManager.init(this);
+        CommandsManager.init(this);
     }
 
     @Override
