@@ -5,6 +5,7 @@ import com.sol.eventsHelper.Managers.PluginManager;
 import com.sol.eventsHelper.Utils.MessageTemplates;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
+import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -29,8 +30,8 @@ public class LockCommand implements CommandExecutor, TabCompleter {
         plugin.getConfig().set("locked", !plugin.getConfig().getBoolean("locked"));
         plugin.saveConfig();
 
-        sender.sendMessage(
-                Component.text("Server is now "+(plugin.getConfig().getBoolean("locked")?"locked":"unlocked")+".", NamedTextColor.YELLOW)
+        Bukkit.broadcast(
+                Component.text("Server is now " + (plugin.getConfig().getBoolean("locked") ? "locked" : "unlocked") + ".", NamedTextColor.YELLOW)
         );
         return true;
     }
