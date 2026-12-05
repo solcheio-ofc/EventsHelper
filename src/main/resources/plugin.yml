@@ -1,5 +1,8 @@
 name: EventsHelper
 version: '${version}'
+authors: [sol_cheio]
+
+website: https://github.com/solcheio-ofc/EventsHelper
 
 main: com.sol.eventsHelper.EventsHelper
 api-version: '26.2'
