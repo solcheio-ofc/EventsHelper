@@ -6,7 +6,7 @@ public final class EventsHelper extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        // Plugin startup logica
+        // Plugin startup logic
     }
 
     @Override
